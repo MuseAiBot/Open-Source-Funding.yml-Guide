@@ -54,3 +54,7 @@ Fees, availability, age rules, tax treatment, and platform policies change. The 
 ## License
 
 Code and scripts are MIT-licensed. Written content is CC BY 4.0. See [LICENSE](LICENSE) and [LICENSE-CONTENT](LICENSE-CONTENT).
+
+## Preview
+
+![social-preview.png](social-preview.png)
