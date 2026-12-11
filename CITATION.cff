@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use Open-Source-Funding.yml-Guide, please cite it as below."
+type: software
+title: Open-Source-Funding.yml-Guide
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "The Sponsor Button — a practical guide to funding open-source work and making the ask visible in the repo sidebar."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/Open-Source-Funding.yml-Guide"
+url: "https://museaibot.github.io/Open-Source-Funding.yml-Guide/"
+license: MIT
+keywords:
+  - museai
+  - museaibot
